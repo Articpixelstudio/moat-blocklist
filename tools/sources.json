@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "name": "blocklistproject-gambling",
+      "url": "https://raw.githubusercontent.com/blocklistproject/Lists/master/gambling.txt",
+      "license": "check before use",
+      "note": "Repository archived on 2026-10-27, so this is a frozen but large seed. Contains spam and false positives."
+    },
+    {
+      "name": "stevenblack-gambling",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling-only/hosts",
+      "license": "check before use",
+      "note": "Small curated gambling extension. Verify that this URL still exists."
+    },
+    {
+      "name": "hagezi-gambling",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/domains/gambling.txt",
+      "license": "check before use",
+      "note": "Actively maintained gambling list. Verify the URL and read its license carefully."
+    }
+  ]
+}

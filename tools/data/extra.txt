@@ -1,0 +1,1 @@
+# Domains to add manually or from user reports (one per line)
